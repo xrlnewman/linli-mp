@@ -1,0 +1,65 @@
+/**
+ * uni-app 全局样式变量（邻里平台主题）
+ * 风格：温暖橙绿、乡镇亲和、大字号大按钮、低识字友好
+ * 这些变量会被 uni-app 内置组件 & 公共样式复用
+ */
+
+/* ============ 主题色（温暖橙 + 亲和绿） ============ */
+$linli-primary: #ff7a45;       // 主色：暖橙（行动按钮、强调）
+$linli-primary-light: #ffece4; // 主色浅底
+$linli-secondary: #52b788;     // 辅色：亲和绿（团长/成功/通过）
+$linli-secondary-light: #e6f4ec;
+$linli-accent: #ffb703;        // 点缀：明黄（价格、优惠）
+
+/* 兼容 uni 内置组件的标准变量名 */
+$uni-color-primary: #ff7a45;
+$uni-color-success: #52b788;
+$uni-color-warning: #ffb703;
+$uni-color-error: #e5484d;
+
+/* ============ 文字颜色 ============ */
+$uni-text-color: #2b2b2b;            // 基本（高对比深色）
+$uni-text-color-inverse: #ffffff;    // 反色
+$uni-text-color-grey: #8a8a8a;       // 辅助灰
+$uni-text-color-placeholder: #b0b0b0;
+$uni-text-color-disable: #c8c8c8;
+
+/* ============ 背景颜色 ============ */
+$uni-bg-color: #ffffff;
+$uni-bg-color-grey: #f6f7f9;         // 页面底色（淡灰，护眼）
+$uni-bg-color-hover: #f1f1f1;
+$uni-bg-color-mask: rgba(0, 0, 0, 0.5);
+
+/* ============ 边框 ============ */
+$uni-border-color: #ececec;
+
+/* ============ 字号（整体偏大，照顾低识字/老人） ============ */
+$uni-font-size-sm: 26rpx;
+$uni-font-size-base: 30rpx;
+$uni-font-size-lg: 34rpx;
+$linli-font-size-xl: 40rpx;          // 大标题
+$linli-font-size-huge: 56rpx;        // 价格等重点数字
+
+/* ============ 圆角（大圆角，柔和亲切） ============ */
+$uni-border-radius-sm: 8rpx;
+$uni-border-radius-base: 16rpx;
+$uni-border-radius-lg: 24rpx;
+$linli-border-radius-card: 24rpx;    // 卡片大圆角
+$uni-border-radius-circle: 50%;
+
+/* ============ 间距 ============ */
+$uni-spacing-row-sm: 10rpx;
+$uni-spacing-row-base: 20rpx;
+$uni-spacing-row-lg: 30rpx;
+$uni-spacing-col-sm: 8rpx;
+$uni-spacing-col-base: 16rpx;
+$uni-spacing-col-lg: 24rpx;
+
+/* ============ 文章场景（保留 uni 默认，避免组件报错） ============ */
+$uni-opacity-disabled: 0.3;
+$uni-color-title: #2b2b2b;
+$uni-font-size-title: 40rpx;
+$uni-color-subtitle: #555;
+$uni-font-size-subtitle: 34rpx;
+$uni-color-paragraph: #3f536e;
+$uni-font-size-paragraph: 30rpx;

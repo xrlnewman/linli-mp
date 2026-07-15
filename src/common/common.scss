@@ -1,0 +1,138 @@
+/**
+ * 全局公共样式（邻里平台）
+ * 在 App.vue 里 @import 引入，全局生效
+ * 设计目标：低识字友好——大圆角卡片、大字号、大按钮、高对比
+ * 注：uni.scss 的变量会被 uni-app 自动注入，这里可直接使用
+ */
+
+page {
+  background-color: $uni-bg-color-grey;
+  color: $uni-text-color;
+  font-size: $uni-font-size-base;
+  /* 系统字体，渲染清晰 */
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica,
+    'PingFang SC', 'Microsoft YaHei', sans-serif;
+  line-height: 1.5;
+}
+
+/* ============ 通用容器 ============ */
+.l-page {
+  min-height: 100vh;
+  padding: 24rpx;
+  box-sizing: border-box;
+}
+
+/* ============ 大圆角卡片 ============ */
+.l-card {
+  background: $uni-bg-color;
+  border-radius: $linli-border-radius-card;
+  padding: 28rpx;
+  margin-bottom: 24rpx;
+  box-shadow: 0 6rpx 20rpx rgba(0, 0, 0, 0.05);
+}
+
+/* ============ 大按钮 ============ */
+.l-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 92rpx;
+  line-height: 92rpx;
+  border-radius: 46rpx;
+  font-size: $uni-font-size-lg;
+  font-weight: 600;
+  color: #fff;
+  background: $linli-primary;
+  border: none;
+}
+.l-btn::after {
+  border: none; /* 去掉 uni button 默认边框 */
+}
+.l-btn--primary {
+  background: $linli-primary;
+}
+.l-btn--secondary {
+  background: $linli-secondary;
+}
+.l-btn--plain {
+  background: $linli-primary-light;
+  color: $linli-primary;
+}
+.l-btn--block {
+  width: 100%;
+}
+.l-btn--disabled {
+  background: $uni-text-color-disable;
+  color: #fff;
+}
+
+/* ============ 文字工具类 ============ */
+.l-title {
+  font-size: $linli-font-size-xl;
+  font-weight: 700;
+  color: $uni-color-title;
+}
+.l-subtitle {
+  font-size: $uni-font-size-lg;
+  font-weight: 600;
+  color: $uni-text-color;
+}
+.l-text-muted {
+  color: $uni-text-color-grey;
+  font-size: $uni-font-size-sm;
+}
+/* 价格：醒目大数字 */
+.l-price {
+  color: $uni-color-error;
+  font-weight: 700;
+}
+.l-price--huge {
+  font-size: $linli-font-size-huge;
+}
+
+/* ============ 主色/辅色文字 ============ */
+.l-color-primary {
+  color: $linli-primary;
+}
+.l-color-secondary {
+  color: $linli-secondary;
+}
+
+/* ============ 行内布局工具 ============ */
+.l-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.l-row--between {
+  justify-content: space-between;
+}
+.l-flex-1 {
+  flex: 1;
+  min-width: 0;
+}
+
+/* ============ 占位页（建设中 stub 用） ============ */
+.l-stub {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60rpx;
+  box-sizing: border-box;
+}
+.l-stub__icon {
+  font-size: 120rpx;
+  margin-bottom: 30rpx;
+}
+.l-stub__title {
+  font-size: $linli-font-size-xl;
+  font-weight: 700;
+  color: $uni-text-color;
+  margin-bottom: 16rpx;
+}
+.l-stub__desc {
+  font-size: $uni-font-size-base;
+  color: $uni-text-color-grey;
+}
